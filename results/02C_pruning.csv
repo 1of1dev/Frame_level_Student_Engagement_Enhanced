@@ -1,0 +1,19 @@
+model,sparsity,gzip_weights_KB,accuracy,macro_f1
+Paper CNN (trained),0.0,8215.88,65.71,60.2
+Paper CNN (trained),0.5,4882.79,66.88,61.49
+Paper CNN (trained),0.7,3305.07,66.88,59.16
+Paper CNN (trained),0.8,2457.7,64.66,56.0
+Paper CNN (trained),0.9,1546.99,62.7,42.1
+Paper CNN (trained),0.95,1030.29,52.49,22.95
+MLP,0.0,357.95,65.84,51.23
+MLP,0.5,211.6,64.92,54.52
+MLP,0.7,143.16,60.86,47.34
+MLP,0.8,105.99,59.16,43.93
+MLP,0.9,67.12,56.02,35.36
+MLP,0.95,46.7,52.49,22.95
+Compact CNN,0.0,167.56,64.92,58.07
+Compact CNN,0.5,100.15,64.53,55.27
+Compact CNN,0.7,68.44,62.3,43.75
+Compact CNN,0.8,51.11,58.51,38.96
+Compact CNN,0.9,32.47,52.75,25.98
+Compact CNN,0.95,22.09,56.15,36.85

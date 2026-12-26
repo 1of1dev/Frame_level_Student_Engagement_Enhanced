@@ -1,0 +1,40 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cloned base-paper repository: it has its own .git, and its WACV_train_data.csv (124 MB)
+# is over GitHub's 100 MB file limit. baseline_engagement.ipynb (cells 1-2) re-clones it
+# and re-downloads the CSV.
+Frame-level-student-engagement/
+
+# Data files that may be downloaded elsewhere
+WACV_train_data.csv
+WACV_data.zip
+DAiSEE_TL_data.csv
+
+# Notebook run logs
+results/*.log
+
+# Saved models / temporary exports
+*.keras
+*.h5
+*.tflite
+*.ubj
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json

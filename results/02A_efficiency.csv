@@ -1,0 +1,6 @@
+model,params (XGB: split nodes),size_KB,gzip_KB,latency_ms/frame,throughput_frames/s,accuracy,macro_f1
+XGB (paper),8883,793.66,265.36,0.89,229650.11,64.27,53.7
+Paper CNN (trained),2265811,26592.17,23328.19,9.45,10409.16,65.71,60.2
+GAP-CNN,19411,267.23,217.99,8.47,13319.69,57.2,36.13
+Compact CNN,46035,579.21,510.35,8.05,34503.0,64.92,58.07
+MLP,99331,1198.43,1068.4,4.01,70406.96,65.84,51.23

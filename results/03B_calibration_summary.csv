@@ -1,0 +1,9 @@
+model,calibration,T,ECE,NLL,Brier,AURC,accuracy
+XGB,uncalibrated,2.409,19.098,0.928,0.539,28.164,63.033
+XGB,temperature-scaled,2.409,4.55,0.733,0.47,28.577,63.033
+XGB + noise aug,uncalibrated,2.45,18.319,0.908,0.53,27.432,63.286
+XGB + noise aug,temperature-scaled,2.45,4.055,0.725,0.465,27.821,63.286
+MLP,uncalibrated,1.247,4.814,0.74,0.465,27.91,63.863
+MLP,temperature-scaled,1.247,4.61,0.734,0.466,28.134,63.863
+MLP + noise aug,uncalibrated,1.289,5.167,0.74,0.47,28.374,63.208
+MLP + noise aug,temperature-scaled,1.289,4.446,0.734,0.469,28.56,63.208

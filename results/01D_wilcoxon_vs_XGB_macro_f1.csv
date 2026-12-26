@@ -1,0 +1,15 @@
+model,mean_diff_macro_f1(pts),wins/15,p_value,significant(p<0.05)
+"XGB (1645 feats, A2 baseline)",-1.02,5,0.063720703125,False
+"Paper CNN (1 epoch, as released)",-15.39,0,6.103515625e-05,True
+Paper CNN (trained),-2.86,4,0.0067138671875,True
+GAP-CNN,-16.25,0,6.103515625e-05,True
+Compact CNN,-4.75,3,0.0008544921875,True
+MLP,0.93,9,0.389404296875,False
+XGB + class weights,1.59,12,0.0067138671875,True
+XGB + SMOTE,1.92,13,0.00115966796875,True
+MLP + class weights,-2.07,7,0.10699462890625,False
+MLP + focal loss,-1.03,7,0.25238037109375,False
+MLP + SMOTE,0.48,8,0.803955078125,False
+XGB top-50 features,-4.75,0,6.103515625e-05,True
+XGB top-100 features,-2.56,3,0.00201416015625,True
+XGB top-200 features,-1.73,4,0.0067138671875,True

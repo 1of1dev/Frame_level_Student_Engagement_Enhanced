@@ -1,0 +1,9 @@
+model,probabilities,AURC(%),acc@50% coverage,acc@70% coverage,acc@90% coverage,acc@100% coverage
+XGB,raw,28.2,70.89,67.73,64.61,63.03
+XGB,temp-scaled,28.53,70.25,67.48,64.52,63.03
+XGB + noise aug,raw,27.45,71.52,67.81,64.73,63.29
+XGB + noise aug,temp-scaled,27.85,71.1,67.43,64.88,63.29
+MLP,raw,28.04,70.88,67.84,65.38,63.86
+MLP,temp-scaled,28.14,70.39,67.75,65.42,63.86
+MLP + noise aug,raw,28.46,70.6,67.18,64.56,63.21
+MLP + noise aug,temp-scaled,28.58,70.41,67.43,64.67,63.21
